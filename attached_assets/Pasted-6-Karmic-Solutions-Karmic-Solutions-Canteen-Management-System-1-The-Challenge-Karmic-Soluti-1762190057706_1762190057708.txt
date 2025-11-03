@@ -1,0 +1,119 @@
+6. Karmic Solutions
+
+
+
+Karmic Solutions Canteen Management System
+
+1. The Challenge
+
+
+
+Karmic Solutions currently faces significant food wastage and operational inefficiency within
+
+its complimentary employee canteen service. The existing manual process for tracking daily
+
+meal preferences lacks coordination, leading to:
+
+Inaccurate estimation of meal quantities.
+
+Excessive food preparation and high levels of waste.
+
+Last-minute confusion for both canteen staff and employees.
+
+This inefficiency creates unnecessary costs and undermines the sustainability of this valuable
+
+employee benefit.
+
+2. The Proposed Solution
+
+
+
+Development of the "Karmic Canteen App," a dedicated web and mobile application tobridge the communication gap between employees and the canteen administration. This
+
+system will automate the process of meal selection, data consolidation, and reporting,
+
+ensuring food is prepared based on precise, confirmed demand.
+
+3. Core Features
+
+
+
+The application will be divided into two primary modules:
+
+A. Employee Module:
+
+1. Secure Authentication: Employees will log in using their existing Karmic Solutions
+
+
+
+credentials.
+
+2. Daily Menu Display: Users can view the complete menu for the following day's
+
+
+
+breakfast, lunch, and evening snacks.
+
+3. Meal Confirmation: Employees must confirm (opt-in or opt-out) their meal selections
+
+
+
+for the next day before a 9:00 PM cut-off time.
+
+4. Automated Reminders: The system will send timely push notifications to remind
+
+
+
+employees to submit their preferences before the daily deadline.
+
+5. Flexible Selection: Users can modify or cancel their meal requests at any point up
+
+
+
+until the 9:00 PM lock.
+
+B. Canteen Administration Module:
+
+1. Dynamic Menu Management: A secure admin dashboard allows staff to easily add,
+
+
+
+update, or delete daily menu items for each meal service.
+
+2. Consolidated Reporting: Immediately after the 9:00 PM deadline, the system
+
+
+
+generates a precise, consolidated report detailing the exact number of meals required
+
+for each item and service.
+
+3. Data-Driven Planning: Access to daily reports and historical data enables the canteen
+
+
+
+team to accurately plan purchasing and preparation, directly addressing the core
+
+problem of overproduction.
+
+In this we have to make 2 interface one for EDMIN AND the other for Users.
+Lets only focus on user
+In user Initially he need to register using his Employee id,ph no,gmail of KERAMIC SOLUTION domain,Name, password..
+And Everytime he uses this je logs in
+While logging ask him His email and password .
+After logs in Hee sees two options "Weekly" and "Daily"
+If he selects daily Further he is given with 2 options "work from home" and "on-site"
+If he confirms woke from home he'll be done logging in further we won't disturb him.
+If he selects onsite he will be shown Menu of the Next day in which there will be option to select Breakfast, Lunch,Snacks,Dinner in which he will Select what he want for the next day.This is one phase.
+
+Now When the second day begins he will get the food based on the entry he made previous day (before 9pm).
+Now again in the present day He will be notified 3 time in morning afternoon and Evening before 9pm for Making entry of the next day food these are done before 9pm and along with it he'll be given Edit and Delete the entries Option This will be enabled till the 10pm of the same day.
+
+Now if he selects "weekly" option initially , you should add all the features given for the daily only nofication will be changed as below He give make the entries until the end of that week if suppose he doesn't come tmrw he'll be getting delete option where he must delete the entire weeks schedule.And at the weekend on Saturday Sunday 3 times per day he'll be notified for making Foood entires for the next week
+For frontend use react,js
+Backend python (django or flask)
+Database we thought of use firebase for the purpose of secure login authentication and also storing data.
+Help me in achieving all this useing free resources and also we thought of using netlifly
+
+In the next phase we are planning to make the admin interface where the admin logs in after 10pm for checking Tommorows record
+He will be shown total count for breakfast,dinner, Lunch and snacks of the next day.
